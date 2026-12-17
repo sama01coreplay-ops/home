@@ -1,33 +1,14 @@
 # sama01coreplay.github.io
-welcome to my github page!
 
+Página inicial dos meus projetos.
 
-my projects:
+## Projetos
+- [meidroid](https://github.com/sama01coreplay-ops/meidroid) - solução de root para Android 4.3 - 12.0
+- [automation-.bat](https://github.com/sama01coreplay-ops/automation-.bat) - automação para ADB e outros programas em um único .bat
+- [VMOS pro moded roms](https://github.com/sama01coreplay-ops/VMOS-pro-moded-rom) - ROMs modificadas para o VMOS Pro
+- [sskart](https://github.com/sama01coreplay-ops/sskart) - programa para rodar jogos de N64
 
-1- meidroid
-
-2- automation .bat
-
-3- VMOS pro moded roms
-
-4- sskart
-
-links:
-
-meidroid: https://github.com/sama01coreplay-ops/meidroid
-
-sskart: https://github.com/sama01coreplay-ops/sskart
-
-automation .bat: https://github.com/sama01coreplay-ops/automation-.bat
-
-VMOS pro moded rom: https://github.com/sama01coreplay-ops/VMOS-pro-moded-rom
-
-# meidroid
-meidroid its a root solution and a root metode for android 4.3 - 12.0
-
-meidroid debug = meidroid debug version
-
-meidroid MI = meidroid release version
-
-* [Ver o projeto do meidroid](./projetos/meidroid/readme.md)
-
+## Estrutura
+- `README.md` - esta página
+- `projetos/` - páginas individuais dos projetos
+- `.github/` - workflows do GitHub Pages
